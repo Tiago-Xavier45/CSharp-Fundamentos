@@ -1,0 +1,14 @@
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresAritimeticos\bin\Debug\net9.0\OperadoresAritimeticos.exe
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresAritimeticos\bin\Debug\net9.0\OperadoresAritimeticos.deps.json
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresAritimeticos\bin\Debug\net9.0\OperadoresAritimeticos.runtimeconfig.json
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresAritimeticos\bin\Debug\net9.0\OperadoresAritimeticos.dll
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresAritimeticos\bin\Debug\net9.0\OperadoresAritimeticos.pdb
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresAritimeticos\obj\Debug\net9.0\OperadoresAritimeticos.GeneratedMSBuildEditorConfig.editorconfig
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresAritimeticos\obj\Debug\net9.0\OperadoresAritimeticos.AssemblyInfoInputs.cache
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresAritimeticos\obj\Debug\net9.0\OperadoresAritimeticos.AssemblyInfo.cs
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresAritimeticos\obj\Debug\net9.0\OperadoresAritimeticos.csproj.CoreCompileInputs.cache
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresAritimeticos\obj\Debug\net9.0\OperadoresAritimeticos.dll
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresAritimeticos\obj\Debug\net9.0\refint\OperadoresAritimeticos.dll
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresAritimeticos\obj\Debug\net9.0\OperadoresAritimeticos.pdb
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresAritimeticos\obj\Debug\net9.0\OperadoresAritimeticos.genruntimeconfig.cache
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresAritimeticos\obj\Debug\net9.0\ref\OperadoresAritimeticos.dll

@@ -1,0 +1,14 @@
+E:\Faculdade\C#.NET\CSFundamentos1\TiposDeDados1\bin\Debug\net9.0\TiposDeDados1.exe
+E:\Faculdade\C#.NET\CSFundamentos1\TiposDeDados1\bin\Debug\net9.0\TiposDeDados1.deps.json
+E:\Faculdade\C#.NET\CSFundamentos1\TiposDeDados1\bin\Debug\net9.0\TiposDeDados1.runtimeconfig.json
+E:\Faculdade\C#.NET\CSFundamentos1\TiposDeDados1\bin\Debug\net9.0\TiposDeDados1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\TiposDeDados1\bin\Debug\net9.0\TiposDeDados1.pdb
+E:\Faculdade\C#.NET\CSFundamentos1\TiposDeDados1\obj\Debug\net9.0\TiposDeDados1.GeneratedMSBuildEditorConfig.editorconfig
+E:\Faculdade\C#.NET\CSFundamentos1\TiposDeDados1\obj\Debug\net9.0\TiposDeDados1.AssemblyInfoInputs.cache
+E:\Faculdade\C#.NET\CSFundamentos1\TiposDeDados1\obj\Debug\net9.0\TiposDeDados1.AssemblyInfo.cs
+E:\Faculdade\C#.NET\CSFundamentos1\TiposDeDados1\obj\Debug\net9.0\TiposDeDados1.csproj.CoreCompileInputs.cache
+E:\Faculdade\C#.NET\CSFundamentos1\TiposDeDados1\obj\Debug\net9.0\TiposDeDados1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\TiposDeDados1\obj\Debug\net9.0\refint\TiposDeDados1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\TiposDeDados1\obj\Debug\net9.0\TiposDeDados1.pdb
+E:\Faculdade\C#.NET\CSFundamentos1\TiposDeDados1\obj\Debug\net9.0\TiposDeDados1.genruntimeconfig.cache
+E:\Faculdade\C#.NET\CSFundamentos1\TiposDeDados1\obj\Debug\net9.0\ref\TiposDeDados1.dll

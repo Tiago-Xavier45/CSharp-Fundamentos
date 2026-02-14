@@ -1,0 +1,14 @@
+E:\Faculdade\C#.NET\CSFundamentos1\Constantes1\bin\Debug\net9.0\Constantes1.exe
+E:\Faculdade\C#.NET\CSFundamentos1\Constantes1\bin\Debug\net9.0\Constantes1.deps.json
+E:\Faculdade\C#.NET\CSFundamentos1\Constantes1\bin\Debug\net9.0\Constantes1.runtimeconfig.json
+E:\Faculdade\C#.NET\CSFundamentos1\Constantes1\bin\Debug\net9.0\Constantes1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\Constantes1\bin\Debug\net9.0\Constantes1.pdb
+E:\Faculdade\C#.NET\CSFundamentos1\Constantes1\obj\Debug\net9.0\Constantes1.GeneratedMSBuildEditorConfig.editorconfig
+E:\Faculdade\C#.NET\CSFundamentos1\Constantes1\obj\Debug\net9.0\Constantes1.AssemblyInfoInputs.cache
+E:\Faculdade\C#.NET\CSFundamentos1\Constantes1\obj\Debug\net9.0\Constantes1.AssemblyInfo.cs
+E:\Faculdade\C#.NET\CSFundamentos1\Constantes1\obj\Debug\net9.0\Constantes1.csproj.CoreCompileInputs.cache
+E:\Faculdade\C#.NET\CSFundamentos1\Constantes1\obj\Debug\net9.0\Constantes1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\Constantes1\obj\Debug\net9.0\refint\Constantes1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\Constantes1\obj\Debug\net9.0\Constantes1.pdb
+E:\Faculdade\C#.NET\CSFundamentos1\Constantes1\obj\Debug\net9.0\Constantes1.genruntimeconfig.cache
+E:\Faculdade\C#.NET\CSFundamentos1\Constantes1\obj\Debug\net9.0\ref\Constantes1.dll

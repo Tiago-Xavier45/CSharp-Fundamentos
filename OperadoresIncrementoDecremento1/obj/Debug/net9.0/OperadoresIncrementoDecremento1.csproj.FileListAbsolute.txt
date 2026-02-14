@@ -1,0 +1,14 @@
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresIncrementoDecremento1\bin\Debug\net9.0\OperadoresIncrementoDecremento1.exe
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresIncrementoDecremento1\bin\Debug\net9.0\OperadoresIncrementoDecremento1.deps.json
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresIncrementoDecremento1\bin\Debug\net9.0\OperadoresIncrementoDecremento1.runtimeconfig.json
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresIncrementoDecremento1\bin\Debug\net9.0\OperadoresIncrementoDecremento1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresIncrementoDecremento1\bin\Debug\net9.0\OperadoresIncrementoDecremento1.pdb
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresIncrementoDecremento1\obj\Debug\net9.0\OperadoresIncrementoDecremento1.GeneratedMSBuildEditorConfig.editorconfig
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresIncrementoDecremento1\obj\Debug\net9.0\OperadoresIncrementoDecremento1.AssemblyInfoInputs.cache
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresIncrementoDecremento1\obj\Debug\net9.0\OperadoresIncrementoDecremento1.AssemblyInfo.cs
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresIncrementoDecremento1\obj\Debug\net9.0\OperadoresIncrementoDecremento1.csproj.CoreCompileInputs.cache
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresIncrementoDecremento1\obj\Debug\net9.0\OperadoresIncrementoDecremento1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresIncrementoDecremento1\obj\Debug\net9.0\refint\OperadoresIncrementoDecremento1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresIncrementoDecremento1\obj\Debug\net9.0\OperadoresIncrementoDecremento1.pdb
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresIncrementoDecremento1\obj\Debug\net9.0\OperadoresIncrementoDecremento1.genruntimeconfig.cache
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresIncrementoDecremento1\obj\Debug\net9.0\ref\OperadoresIncrementoDecremento1.dll

@@ -1,0 +1,14 @@
+E:\Faculdade\C#.NET\CSFundamentos1\SaidaDeDados\bin\Debug\net9.0\SaidaDeDados.exe
+E:\Faculdade\C#.NET\CSFundamentos1\SaidaDeDados\bin\Debug\net9.0\SaidaDeDados.deps.json
+E:\Faculdade\C#.NET\CSFundamentos1\SaidaDeDados\bin\Debug\net9.0\SaidaDeDados.runtimeconfig.json
+E:\Faculdade\C#.NET\CSFundamentos1\SaidaDeDados\bin\Debug\net9.0\SaidaDeDados.dll
+E:\Faculdade\C#.NET\CSFundamentos1\SaidaDeDados\bin\Debug\net9.0\SaidaDeDados.pdb
+E:\Faculdade\C#.NET\CSFundamentos1\SaidaDeDados\obj\Debug\net9.0\SaidaDeDados.GeneratedMSBuildEditorConfig.editorconfig
+E:\Faculdade\C#.NET\CSFundamentos1\SaidaDeDados\obj\Debug\net9.0\SaidaDeDados.AssemblyInfoInputs.cache
+E:\Faculdade\C#.NET\CSFundamentos1\SaidaDeDados\obj\Debug\net9.0\SaidaDeDados.AssemblyInfo.cs
+E:\Faculdade\C#.NET\CSFundamentos1\SaidaDeDados\obj\Debug\net9.0\SaidaDeDados.csproj.CoreCompileInputs.cache
+E:\Faculdade\C#.NET\CSFundamentos1\SaidaDeDados\obj\Debug\net9.0\SaidaDeDados.dll
+E:\Faculdade\C#.NET\CSFundamentos1\SaidaDeDados\obj\Debug\net9.0\refint\SaidaDeDados.dll
+E:\Faculdade\C#.NET\CSFundamentos1\SaidaDeDados\obj\Debug\net9.0\SaidaDeDados.pdb
+E:\Faculdade\C#.NET\CSFundamentos1\SaidaDeDados\obj\Debug\net9.0\SaidaDeDados.genruntimeconfig.cache
+E:\Faculdade\C#.NET\CSFundamentos1\SaidaDeDados\obj\Debug\net9.0\ref\SaidaDeDados.dll

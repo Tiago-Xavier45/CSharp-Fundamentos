@@ -1,0 +1,14 @@
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresRelacionais1\bin\Debug\net9.0\OperadoresRelacionais1.exe
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresRelacionais1\bin\Debug\net9.0\OperadoresRelacionais1.deps.json
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresRelacionais1\bin\Debug\net9.0\OperadoresRelacionais1.runtimeconfig.json
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresRelacionais1\bin\Debug\net9.0\OperadoresRelacionais1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresRelacionais1\bin\Debug\net9.0\OperadoresRelacionais1.pdb
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresRelacionais1\obj\Debug\net9.0\OperadoresRelacionais1.GeneratedMSBuildEditorConfig.editorconfig
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresRelacionais1\obj\Debug\net9.0\OperadoresRelacionais1.AssemblyInfoInputs.cache
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresRelacionais1\obj\Debug\net9.0\OperadoresRelacionais1.AssemblyInfo.cs
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresRelacionais1\obj\Debug\net9.0\OperadoresRelacionais1.csproj.CoreCompileInputs.cache
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresRelacionais1\obj\Debug\net9.0\OperadoresRelacionais1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresRelacionais1\obj\Debug\net9.0\refint\OperadoresRelacionais1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresRelacionais1\obj\Debug\net9.0\OperadoresRelacionais1.pdb
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresRelacionais1\obj\Debug\net9.0\OperadoresRelacionais1.genruntimeconfig.cache
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresRelacionais1\obj\Debug\net9.0\ref\OperadoresRelacionais1.dll

@@ -1,0 +1,14 @@
+E:\Faculdade\C#.NET\CSFundamentos1\NullabeTypes1\bin\Debug\net9.0\NullabeTypes1.exe
+E:\Faculdade\C#.NET\CSFundamentos1\NullabeTypes1\bin\Debug\net9.0\NullabeTypes1.deps.json
+E:\Faculdade\C#.NET\CSFundamentos1\NullabeTypes1\bin\Debug\net9.0\NullabeTypes1.runtimeconfig.json
+E:\Faculdade\C#.NET\CSFundamentos1\NullabeTypes1\bin\Debug\net9.0\NullabeTypes1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\NullabeTypes1\bin\Debug\net9.0\NullabeTypes1.pdb
+E:\Faculdade\C#.NET\CSFundamentos1\NullabeTypes1\obj\Debug\net9.0\NullabeTypes1.GeneratedMSBuildEditorConfig.editorconfig
+E:\Faculdade\C#.NET\CSFundamentos1\NullabeTypes1\obj\Debug\net9.0\NullabeTypes1.AssemblyInfoInputs.cache
+E:\Faculdade\C#.NET\CSFundamentos1\NullabeTypes1\obj\Debug\net9.0\NullabeTypes1.AssemblyInfo.cs
+E:\Faculdade\C#.NET\CSFundamentos1\NullabeTypes1\obj\Debug\net9.0\NullabeTypes1.csproj.CoreCompileInputs.cache
+E:\Faculdade\C#.NET\CSFundamentos1\NullabeTypes1\obj\Debug\net9.0\NullabeTypes1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\NullabeTypes1\obj\Debug\net9.0\refint\NullabeTypes1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\NullabeTypes1\obj\Debug\net9.0\NullabeTypes1.pdb
+E:\Faculdade\C#.NET\CSFundamentos1\NullabeTypes1\obj\Debug\net9.0\NullabeTypes1.genruntimeconfig.cache
+E:\Faculdade\C#.NET\CSFundamentos1\NullabeTypes1\obj\Debug\net9.0\ref\NullabeTypes1.dll

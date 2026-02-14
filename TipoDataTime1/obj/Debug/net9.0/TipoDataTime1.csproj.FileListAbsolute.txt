@@ -1,0 +1,14 @@
+E:\Faculdade\C#.NET\CSFundamentos1\TipoDataTime1\bin\Debug\net9.0\TipoDataTime1.exe
+E:\Faculdade\C#.NET\CSFundamentos1\TipoDataTime1\bin\Debug\net9.0\TipoDataTime1.deps.json
+E:\Faculdade\C#.NET\CSFundamentos1\TipoDataTime1\bin\Debug\net9.0\TipoDataTime1.runtimeconfig.json
+E:\Faculdade\C#.NET\CSFundamentos1\TipoDataTime1\bin\Debug\net9.0\TipoDataTime1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\TipoDataTime1\bin\Debug\net9.0\TipoDataTime1.pdb
+E:\Faculdade\C#.NET\CSFundamentos1\TipoDataTime1\obj\Debug\net9.0\TipoDataTime1.GeneratedMSBuildEditorConfig.editorconfig
+E:\Faculdade\C#.NET\CSFundamentos1\TipoDataTime1\obj\Debug\net9.0\TipoDataTime1.AssemblyInfoInputs.cache
+E:\Faculdade\C#.NET\CSFundamentos1\TipoDataTime1\obj\Debug\net9.0\TipoDataTime1.AssemblyInfo.cs
+E:\Faculdade\C#.NET\CSFundamentos1\TipoDataTime1\obj\Debug\net9.0\TipoDataTime1.csproj.CoreCompileInputs.cache
+E:\Faculdade\C#.NET\CSFundamentos1\TipoDataTime1\obj\Debug\net9.0\TipoDataTime1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\TipoDataTime1\obj\Debug\net9.0\refint\TipoDataTime1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\TipoDataTime1\obj\Debug\net9.0\TipoDataTime1.pdb
+E:\Faculdade\C#.NET\CSFundamentos1\TipoDataTime1\obj\Debug\net9.0\TipoDataTime1.genruntimeconfig.cache
+E:\Faculdade\C#.NET\CSFundamentos1\TipoDataTime1\obj\Debug\net9.0\ref\TipoDataTime1.dll

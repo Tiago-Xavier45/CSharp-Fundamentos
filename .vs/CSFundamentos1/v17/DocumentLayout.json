@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Faculdade\\C#.NET\\CSFundamentos1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2D9AE87-7775-4F1D-A4B8-B5F8EECF05E2}|TiposDeReferenciaAnulaveis1\\TiposDeReferenciaAnulaveis1.csproj|e:\\faculdade\\c#.net\\csfundamentos1\\tiposdereferenciaanulaveis1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2D9AE87-7775-4F1D-A4B8-B5F8EECF05E2}|TiposDeReferenciaAnulaveis1\\TiposDeReferenciaAnulaveis1.csproj|solutionrelative:tiposdereferenciaanulaveis1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F94EC68-4E0B-4959-9520-DC0254387319}|PrecedenciaOperadores1\\PrecedenciaOperadores1.csproj|e:\\faculdade\\c#.net\\csfundamentos1\\precedenciaoperadores1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F94EC68-4E0B-4959-9520-DC0254387319}|PrecedenciaOperadores1\\PrecedenciaOperadores1.csproj|solutionrelative:precedenciaoperadores1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Faculdade\\C#.NET\\CSFundamentos1\\TiposDeReferenciaAnulaveis1\\Program.cs",
+              "RelativeDocumentMoniker": "TiposDeReferenciaAnulaveis1\\Program.cs",
+              "ToolTip": "E:\\Faculdade\\C#.NET\\CSFundamentos1\\TiposDeReferenciaAnulaveis1\\Program.cs",
+              "RelativeToolTip": "TiposDeReferenciaAnulaveis1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T01:02:32.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Faculdade\\C#.NET\\CSFundamentos1\\PrecedenciaOperadores1\\Program.cs",
+              "RelativeDocumentMoniker": "PrecedenciaOperadores1\\Program.cs",
+              "ToolTip": "E:\\Faculdade\\C#.NET\\CSFundamentos1\\PrecedenciaOperadores1\\Program.cs",
+              "RelativeToolTip": "PrecedenciaOperadores1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T21:11:41.587Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+E:\Faculdade\C#.NET\CSFundamentos1\1ConversaoTipos\bin\Debug\net9.0\1ConversaoTipos.exe
+E:\Faculdade\C#.NET\CSFundamentos1\1ConversaoTipos\bin\Debug\net9.0\1ConversaoTipos.deps.json
+E:\Faculdade\C#.NET\CSFundamentos1\1ConversaoTipos\bin\Debug\net9.0\1ConversaoTipos.runtimeconfig.json
+E:\Faculdade\C#.NET\CSFundamentos1\1ConversaoTipos\bin\Debug\net9.0\1ConversaoTipos.dll
+E:\Faculdade\C#.NET\CSFundamentos1\1ConversaoTipos\bin\Debug\net9.0\1ConversaoTipos.pdb
+E:\Faculdade\C#.NET\CSFundamentos1\1ConversaoTipos\obj\Debug\net9.0\1ConversaoTipos.GeneratedMSBuildEditorConfig.editorconfig
+E:\Faculdade\C#.NET\CSFundamentos1\1ConversaoTipos\obj\Debug\net9.0\1ConversaoTipos.AssemblyInfoInputs.cache
+E:\Faculdade\C#.NET\CSFundamentos1\1ConversaoTipos\obj\Debug\net9.0\1ConversaoTipos.AssemblyInfo.cs
+E:\Faculdade\C#.NET\CSFundamentos1\1ConversaoTipos\obj\Debug\net9.0\1ConversaoTipos.csproj.CoreCompileInputs.cache
+E:\Faculdade\C#.NET\CSFundamentos1\1ConversaoTipos\obj\Debug\net9.0\1ConversaoTipos.dll
+E:\Faculdade\C#.NET\CSFundamentos1\1ConversaoTipos\obj\Debug\net9.0\refint\1ConversaoTipos.dll
+E:\Faculdade\C#.NET\CSFundamentos1\1ConversaoTipos\obj\Debug\net9.0\1ConversaoTipos.pdb
+E:\Faculdade\C#.NET\CSFundamentos1\1ConversaoTipos\obj\Debug\net9.0\1ConversaoTipos.genruntimeconfig.cache
+E:\Faculdade\C#.NET\CSFundamentos1\1ConversaoTipos\obj\Debug\net9.0\ref\1ConversaoTipos.dll

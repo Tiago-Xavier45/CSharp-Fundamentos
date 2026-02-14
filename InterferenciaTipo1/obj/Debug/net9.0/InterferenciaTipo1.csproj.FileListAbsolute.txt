@@ -1,0 +1,14 @@
+E:\Faculdade\C#.NET\CSFundamentos1\InterferenciaTipo1\bin\Debug\net9.0\InterferenciaTipo1.exe
+E:\Faculdade\C#.NET\CSFundamentos1\InterferenciaTipo1\bin\Debug\net9.0\InterferenciaTipo1.deps.json
+E:\Faculdade\C#.NET\CSFundamentos1\InterferenciaTipo1\bin\Debug\net9.0\InterferenciaTipo1.runtimeconfig.json
+E:\Faculdade\C#.NET\CSFundamentos1\InterferenciaTipo1\bin\Debug\net9.0\InterferenciaTipo1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\InterferenciaTipo1\bin\Debug\net9.0\InterferenciaTipo1.pdb
+E:\Faculdade\C#.NET\CSFundamentos1\InterferenciaTipo1\obj\Debug\net9.0\InterferenciaTipo1.GeneratedMSBuildEditorConfig.editorconfig
+E:\Faculdade\C#.NET\CSFundamentos1\InterferenciaTipo1\obj\Debug\net9.0\InterferenciaTipo1.AssemblyInfoInputs.cache
+E:\Faculdade\C#.NET\CSFundamentos1\InterferenciaTipo1\obj\Debug\net9.0\InterferenciaTipo1.AssemblyInfo.cs
+E:\Faculdade\C#.NET\CSFundamentos1\InterferenciaTipo1\obj\Debug\net9.0\InterferenciaTipo1.csproj.CoreCompileInputs.cache
+E:\Faculdade\C#.NET\CSFundamentos1\InterferenciaTipo1\obj\Debug\net9.0\InterferenciaTipo1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\InterferenciaTipo1\obj\Debug\net9.0\refint\InterferenciaTipo1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\InterferenciaTipo1\obj\Debug\net9.0\InterferenciaTipo1.pdb
+E:\Faculdade\C#.NET\CSFundamentos1\InterferenciaTipo1\obj\Debug\net9.0\InterferenciaTipo1.genruntimeconfig.cache
+E:\Faculdade\C#.NET\CSFundamentos1\InterferenciaTipo1\obj\Debug\net9.0\ref\InterferenciaTipo1.dll

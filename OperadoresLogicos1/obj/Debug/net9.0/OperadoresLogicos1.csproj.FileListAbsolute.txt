@@ -1,0 +1,14 @@
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresLogicos1\bin\Debug\net9.0\OperadoresLogicos1.exe
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresLogicos1\bin\Debug\net9.0\OperadoresLogicos1.deps.json
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresLogicos1\bin\Debug\net9.0\OperadoresLogicos1.runtimeconfig.json
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresLogicos1\bin\Debug\net9.0\OperadoresLogicos1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresLogicos1\bin\Debug\net9.0\OperadoresLogicos1.pdb
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresLogicos1\obj\Debug\net9.0\OperadoresLogicos1.GeneratedMSBuildEditorConfig.editorconfig
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresLogicos1\obj\Debug\net9.0\OperadoresLogicos1.AssemblyInfoInputs.cache
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresLogicos1\obj\Debug\net9.0\OperadoresLogicos1.AssemblyInfo.cs
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresLogicos1\obj\Debug\net9.0\OperadoresLogicos1.csproj.CoreCompileInputs.cache
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresLogicos1\obj\Debug\net9.0\OperadoresLogicos1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresLogicos1\obj\Debug\net9.0\refint\OperadoresLogicos1.dll
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresLogicos1\obj\Debug\net9.0\OperadoresLogicos1.pdb
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresLogicos1\obj\Debug\net9.0\OperadoresLogicos1.genruntimeconfig.cache
+E:\Faculdade\C#.NET\CSFundamentos1\OperadoresLogicos1\obj\Debug\net9.0\ref\OperadoresLogicos1.dll
